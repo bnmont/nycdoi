@@ -1,6 +1,6 @@
 {
   "rows": 635,
-  "previous_rows": 634,
+  "previous_rows": 635,
   "enforcement_actions": 515,
   "other_records": 120,
   "categories": 22,
@@ -9,8 +9,8 @@
   "with_amount_recouped": 101,
   "first_date": "2016-09-07",
   "last_date": "2026-12-20",
-  "updated": "December 21, 2026",
-  "updated_iso": "2026-12-21T19:54:48+00:00",
+  "updated": "December 22, 2026",
+  "updated_iso": "2026-12-22T17:39:02+00:00",
   "source_name": "NYC Department of Investigation press release archive",
   "source_url": "https://www.nyc.gov/site/doi/newsroom/press-release-archives.page"
 }
